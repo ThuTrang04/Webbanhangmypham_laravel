@@ -82,12 +82,12 @@
         
         <!-- Messenger Button -->
         <a href="https://m.me/your_facebook_username" target="_blank" 
-           class="group relative flex items-center justify-center w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 text-white rounded-full shadow-2xl shadow-blue-500/40 hover:scale-110 active:scale-95 transition-all duration-300"
+           class="group relative flex items-center justify-center w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-700 text-white rounded-full shadow-2xl shadow-pink/40 hover:scale-110 active:scale-95 transition-all duration-300"
            onmouseenter="document.getElementById('chat-tooltip').classList.remove('opacity-0', 'translate-y-2'); document.getElementById('chat-tooltip').classList.add('opacity-100', 'translate-y-0')"
            onmouseleave="document.getElementById('chat-tooltip').classList.add('opacity-0', 'translate-y-2'); document.getElementById('chat-tooltip').classList.remove('opacity-100', 'translate-y-0')">
             
             <!-- Pulse Animation -->
-            <span class="absolute inset-0 rounded-full bg-blue-500 animate-ping opacity-20 group-hover:hidden"></span>
+            <span class="absolute inset-0 rounded-full bg-pink-500 animate-ping opacity-20 group-hover:hidden"></span>
             
             <!-- Icon -->
             <i class="fa-brands fa-facebook-messenger text-3xl"></i>
