@@ -48,7 +48,7 @@
         <!-- Logo -->
         <a href="{{ route('trangchu') }}" class="text-2xl md:text-3xl font-bold text-brand-primary tracking-wider flex items-center gap-2">
             <i class="fa-solid fa-wand-sparkles text-brand-action"></i>
-            MODERNSHOP
+            BEAUTY STORE
         </a>
 
         <!-- Desktop Navigation -->

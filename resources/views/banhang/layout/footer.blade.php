@@ -4,7 +4,7 @@
             <!-- Brand -->
             <div class="space-y-6">
                 <a href="{{ route('trangchu') }}" class="text-3xl font-serif font-bold text-brand-action tracking-wider flex items-center gap-2">
-                    <i class="fa-solid fa-bag-shopping"></i> MODERNSHOP
+                    <i class="fa-solid fa-wand-sparkles text-brand-action"></i> BEAUTY STORE
                 </a>
                 <p class="text-sm leading-relaxed text-brand-surface/80">
                     Chúng tôi mang đến những sản phẩm chất lượng cao nhất, được tuyển chọn kỹ lưỡng để mang lại trải nghiệm mua sắm tuyệt vời nhất cho khách hàng.
@@ -41,7 +41,7 @@
                     </li>
                     <li class="flex items-center gap-3">
                         <i class="fa fa-envelope text-brand-action"></i>
-                        <span>contact@modernshop.com</span>
+                        <span>contact@beautystore.com</span>
                     </li>
                 </ul>
             </div>
@@ -49,7 +49,7 @@
             <!-- Newsletter -->
             <div>
                 <h4 class="text-lg font-serif font-bold text-brand-action mb-6 uppercase tracking-widest">Đăng ký nhận tin</h4>
-                <p class="text-sm text-brand-surface/80 mb-4">Nhận thông tin ưu đãi mới nhất từ ModernShop.</p>
+                <p class="text-sm text-brand-surface/80 mb-4">Nhận thông tin ưu đãi mới nhất từ Beauty Store.</p>
                 <form action="#" method="post" class="relative">
                     @csrf
                     <input type="email" name="your_email" placeholder="Email của bạn..." class="w-full bg-transparent border-b border-brand-action py-2 text-sm text-white placeholder:text-brand-surface/50 outline-none focus:border-white transition-colors pr-10">
@@ -62,7 +62,7 @@
 
         <!-- Copyright -->
         <div class="pt-8 border-t border-brand-surface/20 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-brand-surface/60">
-            <p>&copy; {{ date('Y') }} ModernShop. All rights reserved.</p>
+            <p>&copy; {{ date('Y') }} Beauty Store. All rights reserved.</p>
             <div class="flex items-center gap-4 text-xl">
                 <i class="fab fa-cc-visa"></i>
                 <i class="fab fa-cc-mastercard"></i>

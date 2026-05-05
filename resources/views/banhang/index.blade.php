@@ -72,9 +72,55 @@
         </div>
     </section>
     @endif
+    
+    <!-- Sản Phẩm Đề Nghị -->
+    <section class="py-16 lg:py-24 bg-brand-surface">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="bg-brand-primary rounded-[3rem] p-12 lg:p-20 relative overflow-hidden shadow-2xl">
+                <!-- Decorative Elements -->
+                <div class="absolute top-0 right-0 w-64 h-64 bg-brand-action/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-brand-action/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+                
+                <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12">
+                    <div class="lg:w-1/3 text-center lg:text-left">
+                        <span class="text-brand-action font-black uppercase tracking-[0.3em] text-xs mb-4 block">Recommended</span>
+                        <h2 class="text-3xl lg:text-5xl font-serif font-bold text-white mb-6 leading-tight">Gợi Ý Cho Bạn</h2>
+                        <p class="text-brand-border/60 text-lg mb-10 max-w-md mx-auto lg:mx-0">Chúng tôi đã tuyển chọn những sản phẩm tuyệt vời nhất dành riêng cho bạn. Đừng bỏ lỡ!</p>
+                        <a href="#all-products" class="inline-flex items-center gap-3 px-8 py-4 bg-brand-action text-white font-black uppercase tracking-widest rounded-2xl hover:bg-white hover:text-brand-primary transition-all duration-500 shadow-xl shadow-brand-action/20">
+                            Xem tất cả <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        @foreach($recommended_products as $item)
+                        <div class="group bg-white/5 backdrop-blur-sm border border-white/10 p-6 rounded-3xl flex items-center gap-6 hover:bg-white/10 transition-all duration-500">
+                            <div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0">
+                                <img src="{{ asset('image/product/'.$item->image) }}" alt="{{ $item->name }}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-white font-bold truncate mb-2">{{ $item->name }}</h3>
+                                <div class="flex items-center gap-3 mb-4">
+                                    @if($item->promotion_price != 0)
+                                        <span class="text-brand-action font-bold">{{ number_format($item->promotion_price) }}₫</span>
+                                        <span class="text-white/30 text-xs line-through">{{ number_format($item->unit_price) }}₫</span>
+                                    @else
+                                        <span class="text-brand-border font-bold">{{ number_format($item->unit_price) }}₫</span>
+                                    @endif
+                                </div>
+                                <a href="{{ route('chitietsanpham', $item->id) }}" class="text-[10px] font-black uppercase tracking-widest text-brand-action hover:text-white transition-colors flex items-center gap-2">
+                                    Chi tiết <i class="fa-solid fa-chevron-right text-[8px]"></i>
+                                </a>
+                            </div>
+                        </div>
+                        @endforeach
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Tất Cả Sản Phẩm -->
-    <section class="py-16 lg:py-24">
+    <section id="all-products" class="py-16 lg:py-24">
         <div class="container mx-auto px-4 lg:px-8">
             <div class="flex flex-col items-center text-center mb-16">
                 <h2 class="text-3xl lg:text-4xl font-bold text-brand-text mb-4">Tất Cả Sản Phẩm</h2>
